@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time rahim</title>
+</head>
+<body>
+    <div id="one">
+       <div>
+        <h1>Time of plan</h1>
+       </div> 
+    </div>
+    <div id="two">
+        <div id="j">
+            <input type="text" placeholder="text" id="word1">
+            <input type="number" placeholder="day" id="fff1" >
+            <input type="number" placeholder="month" id="fff2">
+            <input type="number" placeholder="year" id="ff1">
+            <button onclick="jour(fff1.value,fff2.value,ff1.value,small1)">calcul</button>
+            <small id="small1">....</small>
+            
+        </div>
+        <div id="j">
+            <input type="text" placeholder="text" id="word2">
+            <input type="number" placeholder="day" id="fff3">
+            <input type="number" placeholder="month" id="fff4">
+            <input type="number" placeholder="year" id="ff2">
+            <button onclick="jour(fff3.value,fff4.value,ff2.value,small2)">calcul</button>
+            <small id="small2">....</small>
+        </div>
+        <div id="j">
+            <input type="text" placeholder="text" id="word3">
+            <input type="number"placeholder="day" id="fff5">
+            <input type="number"placeholder="month" id="fff6">
+            <input type="number"placeholder="year" id="ff3">
+            <button onclick="jour(fff5.value,fff6.value,ff3.value,small3)">calcul</button>
+            <small id="small3">....</small>
+        </div>
+        <tr>----------------------------------------------------------------------------------------------</tr>
+        <div id="j">
+            <input type="text" placeholder="text" id="word4">
+            <input type="number"placeholder="day" id="fff7">
+            <input type="number" placeholder="month" id="fff8">
+            <input type="number" placeholder="year" id="ff4">
+            <button onclick="jour(fff7.value,fff8.value,ff4.value,small4)">calcul</button>
+            <small id="small4">....</small>
+        </div>
+        <div id="j">
+            <input type="text" placeholder="text" id="word5">
+            <input type="number" placeholder="day" id="fff9">
+            <input type="number" placeholder="month" id="fff10">
+            <input type="number" placeholder="year" id="ff5">
+            <button onclick="jour(fff9.value,fff10.value,ff5.value,small5)">calcul</button>
+            <small id="small5">....</small>
+        </div>
+        <div id="j">
+            <input type="text" placeholder="text" id="word6">
+            <input type="number" placeholder="day" id="fff11">
+            <input type="number" placeholder="month" id="fff12">
+            <input type="number" placeholder="year" id="ff6">
+            <button onclick="jour(fff11.value,fff12.value,ff6.value,small6)">calcul</button>
+            <small id="small6">....</small>
+        </div>
+        <tr>-----------------------------------------------------------------------------------------------</tr>
+        <div id="j">
+            <input type="text" placeholder="text" id="word7">
+            <input type="number" placeholder="day" id="fff13">
+            <input type="number" placeholder="month" id="fff14">
+            <input type="number" placeholder="year" id="ff7">
+            <button onclick="jour(fff13.value,fff14.value,ff7.value,small7)">calcul</button>
+            <small id="small7">....</small>
+        </div>
+        <div id="j">
+            <input type="text" placeholder="text" id="word8">
+            <input type="number" placeholder="day" id="fff15">
+            <input type="number"placeholder="month" id="fff16">
+            <input type="number" placeholder="year" id="ff8">
+            <button onclick="jour(fff15.value,fff16.value,ff8.value,small8)">calcul</button>
+            <small id="small8">....</small>
+        </div>
+        <div id="j">
+            <input type="text" placeholder="text" id="word9">
+            <input type="number" placeholder="day" id="fff17">
+            <input type="number" placeholder="month" id="fff18">
+            <input type="number"placeholder="year" id="ff9">
+            <button onclick="jour(fff17.value,fff18.value,ff9.value,small9)">calcul</button>
+            <small id="small9">....</small>
+        </div>
+        
+    </div>
+    <div id="three">
+        <input type="number" placeholder="day" id="date1">
+        <input type="number" placeholder="month" id="date2">
+        <input type="number" placeholder="year" id="date3">
+    </div>
+    <style>
+        *{
+            box-sizing: border-box;
+            font-family: 'Segoe UI',Tahoma,sans-serif;
+        }
+        body{
+            margin: 0;
+            padding: 12px;
+            background: radial-gradient(circle at top,#355c6f,#0b1d26 70%);
+            height: 100vh;
+            text-align: center;
+            color: #fff;
+
+        }
+        h1{
+            text-align: center;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            color: rgb(4, 255, 0);
+
+        }
+        #one{
+            height: 10vh;
+            
+        }
+        #two{
+            height: 90vh;
+        }
+        input{
+                width: 38%;
+                height: 40px;
+                border: none;
+                border-radius: 12px;
+                color: black;
+                font-size: 25px;
+        
+        }
+        small{
+            height: 30px;
+            width: 30%;
+        }
+        #fff1,#date1,#date2,#fff2,#fff3,#fff4,#fff5,#fff6,#fff7,#fff8,#fff9,#fff10,#fff11,#fff12,#fff13,#fff14,#fff15,#fff16,#fff17,#fff18{
+           width: 10%;
+            background-color: linear-gradient(135deg,#f5f7fa,#dfe6e9);
+            border: 5px;
+            border-radius: 5px;
+            color: black;
+            font-size: 25px;
+        }
+        #ff1,#ff2,#ff6,#ff3,#ff4,#ff5,#ff7,#ff8,#ff9,#date3{
+            width: 16%;
+            background-color: #fff;
+            border: 5px;
+            border-radius: 5px;
+            color: black;
+            font-size: 25px;
+        }
+        #small{
+             width: 20px;
+             height: 48px;
+            background-color: #fff;
+            border: 5px;
+            border-radius: 5px;
+            color: red;
+        }
+        button{
+            height: 48px;
+             background-color: rgb(43, 171, 226);
+             font-size: 15px;
+        }
+        #j{
+             height:45px;
+        }
+        
+        
+    </style>
+    <script>
+      let fff1=document.getElementById('fff1');
+      let fff2=document.getElementById('fff2');
+      let fff3=document.getElementById('fff3');
+      let fff4=document.getElementById('fff4');
+      let fff5=document.getElementById('fff5');
+      let fff6=document.getElementById('fff6');
+      let fff7=document.getElementById('fff7');
+      let fff8=document.getElementById('fff8');
+      let fff9=document.getElementById('fff9');
+      let fff10=document.getElementById('fff10');
+      let fff11=document.getElementById('fff11');
+      let fff12=document.getElementById('fff12');
+      let fff13=document.getElementById('fff13');
+      let fff14=document.getElementById('fff14');
+      let fff15=document.getElementById('fff15');
+      let fff16=document.getElementById('fff16');
+      let fff17=document.getElementById('fff17');
+      let fff18=document.getElementById('fff18');
+      let ff1=document.getElementById('ff1');
+      let ff2=document.getElementById('ff2');
+      let ff3=document.getElementById('ff3');
+      let ff4=document.getElementById('ff4');
+      let ff5=document.getElementById('ff5');
+      let ff6=document.getElementById('ff6');
+      let ff7=document.getElementById('ff7');
+      let ff8=document.getElementById('ff8');
+      let ff9=document.getElementById('ff9');
+      let date1=document.getElementById('date1');
+      let date2=document.getElementById('date2');
+      let date3=document.getElementById('date3');
+      let word1=document.getElementById('word1');
+      let word2=document.getElementById('word2');
+      let word3=document.getElementById('word3');
+      let word4=document.getElementById('word4');
+      let word5=document.getElementById('word5');
+      let word6=document.getElementById('word6');
+      let word7=document.getElementById('word7');
+      let word8=document.getElementById('word8');
+      let word9=document.getElementById('word9');
+      let z,y,v ,co,x,a,b,c;
+      fff1.addEventListener("input",()=>{
+        localStorage.setItem("fff1",fff1.value)
+      });
+       fff2.addEventListener("input",()=>{
+        localStorage.setItem("fff2",fff2.value)
+      });
+      fff3.addEventListener("input",()=>{
+        localStorage.setItem("fff3",fff3.value)
+      });
+      fff4.addEventListener("input",()=>{
+        localStorage.setItem("fff4",fff4.value)
+      });
+       fff5.addEventListener("input",()=>{
+        localStorage.setItem("fff5",fff5.value)
+      });
+      fff6.addEventListener("input",()=>{
+        localStorage.setItem("fff6",fff6.value)
+      });
+      fff7.addEventListener("input",()=>{
+        localStorage.setItem("fff7",fff7.value)
+      });
+      fff8.addEventListener("input",()=>{
+        localStorage.setItem("fff8",fff8.value)
+      });
+       fff9.addEventListener("input",()=>{
+        localStorage.setItem("fff9",fff9.value)
+      });
+      fff10.addEventListener("input",()=>{
+        localStorage.setItem("fff10",fff10.value)
+      });
+      fff11.addEventListener("input",()=>{
+        localStorage.setItem("fff11",fff11.value)
+      });
+       fff12.addEventListener("input",()=>{
+        localStorage.setItem("fff12",fff12.value)
+      });
+      fff13.addEventListener("input",()=>{
+        localStorage.setItem("fff13",fff13.value)
+      });
+      fff14.addEventListener("input",()=>{
+        localStorage.setItem("fff14",fff14.value)
+      });
+      fff15.addEventListener("input",()=>{
+        localStorage.setItem("fff15",fff15.value)
+      });
+      fff16.addEventListener("input",()=>{
+        localStorage.setItem("fff16",fff16.value)
+      });
+      fff17.addEventListener("input",()=>{
+        localStorage.setItem("fff17",fff17.value)
+      });
+      fff18.addEventListener("input",()=>{
+        localStorage.setItem("fff18",fff18.value)
+      });
+       ff1.addEventListener("input",()=>{
+        localStorage.setItem("ff1",ff1.value)
+      });
+      ff2.addEventListener("input",()=>{
+        localStorage.setItem("ff2",ff2.value)
+      });
+      ff3.addEventListener("input",()=>{
+        localStorage.setItem("ff3",ff3.value)
+      });
+      ff4.addEventListener("input",()=>{
+        localStorage.setItem("ff4",ff4.value)
+      });
+      ff5.addEventListener("input",()=>{
+        localStorage.setItem("ff5",ff5.value)
+      });
+      ff6.addEventListener("input",()=>{
+        localStorage.setItem("ff6",ff6.value)
+      });
+      ff7.addEventListener("input",()=>{
+        localStorage.setItem("ff7",ff7.value)
+      });
+      ff8.addEventListener("input",()=>{
+        localStorage.setItem("ff8",ff8.value)
+      });
+      ff9.addEventListener("input",()=>{
+        localStorage.setItem("ff9",ff9.value)
+      });
+       word1.addEventListener("input",()=>{
+        localStorage.setItem("word1",word1.value);
+      });
+      word2.addEventListener("input",()=>{
+        localStorage.setItem("word2",word2.value)
+      });
+      word3.addEventListener("input",()=>{
+        localStorage.setItem("word3",word3.value)
+      });
+      word4.addEventListener("input",()=>{
+        localStorage.setItem("word4",word4.value)
+      });
+      word5.addEventListener("input",()=>{
+        localStorage.setItem("word5",word5.value)
+      });
+      word6.addEventListener("input",()=>{
+        localStorage.setItem("word6",word6.value)
+      });
+      word7.addEventListener("input",()=>{
+        localStorage.setItem("word7",word7.value)
+      });
+      word8.addEventListener("input",()=>{
+        localStorage.setItem("word8",word8.value)
+      });
+      word9.addEventListener("input",()=>{
+        localStorage.setItem("word9",word9.value)
+      });
+      window.onload=()=>{
+        word1.value=localStorage.getItem("word1") ||"";
+        word2.value=localStorage.getItem("word2") ||"";
+        word3.value=localStorage.getItem("word3") ||"";
+        word4.value=localStorage.getItem("word4") ||"";
+        word5.value=localStorage.getItem("word5") ||"";
+        word6.value=localStorage.getItem("word6") ||"";
+        word7.value=localStorage.getItem("word7") ||"";
+        word8.value=localStorage.getItem("word8") ||"";
+        word9.value=localStorage.getItem("word9") ||"";
+        if(localStorage.getItem("fff1"))
+        fff1.value=localStorage.getItem("fff1");
+        if(localStorage.getItem("fff2"))
+        fff2.value=localStorage.getItem("fff2");
+        if(localStorage.getItem("fff3"))
+        fff3.value=localStorage.getItem("fff3");
+        if(localStorage.getItem("fff4"))
+        fff4.value=localStorage.getItem("fff4");
+        if(localStorage.getItem("fff5"))
+        fff5.value=localStorage.getItem("fff5");
+        if(localStorage.getItem("fff6"))
+        fff6.value=localStorage.getItem("fff6");
+        if(localStorage.getItem("fff7"))
+        fff7.value=localStorage.getItem("fff7");
+        if(localStorage.getItem("fff8"))
+        fff8.value=localStorage.getItem("fff8");
+        if(localStorage.getItem("fff9"))
+        fff9.value=localStorage.getItem("fff9");
+        if(localStorage.getItem("fff10"))
+        fff10.value=localStorage.getItem("fff10");
+        if(localStorage.getItem("fff11"))
+        fff11.value=localStorage.getItem("fff11");
+        if(localStorage.getItem("fff12"))
+        fff12.value=localStorage.getItem("fff12");
+        if(localStorage.getItem("fff13"))
+        fff13.value=localStorage.getItem("fff13"); 
+        if(localStorage.getItem("fff14"))
+        fff14.value=localStorage.getItem("fff14");
+        if(localStorage.getItem("fff15"))
+        fff15.value=localStorage.getItem("fff15");
+        if(localStorage.getItem("fff16"))
+        fff16.value=localStorage.getItem("fff16");
+        if(localStorage.getItem("fff17"))
+        fff17.value=localStorage.getItem("fff17");
+        if(localStorage.getItem("fff18"))
+        fff18.value=localStorage.getItem("fff18");
+        if(localStorage.getItem("ff1"))
+        ff1.value=localStorage.getItem("ff1");
+        if(localStorage.getItem("ff2"))
+        ff2.value=localStorage.getItem("ff2");
+        if(localStorage.getItem("ff3"))
+        ff3.value=localStorage.getItem("ff3");
+        if(localStorage.getItem("ff4"))
+        ff4.value=localStorage.getItem("ff4");
+        if(localStorage.getItem("ff5"))
+        ff5.value=localStorage.getItem("ff5");
+        if(localStorage.getItem("ff6"))
+        ff6.value=localStorage.getItem("ff6");
+        if(localStorage.getItem("ff7"))
+        ff7.value=localStorage.getItem("ff7");
+        if(localStorage.getItem("ff8"))
+        ff8.value=localStorage.getItem("ff8");
+        if(localStorage.getItem("ff9"))
+        ff9.value=localStorage.getItem("ff9");
+      };
+      document.querySelectorAll("input").forEach(input=>{
+        let key=input.id;
+        input.value=localStorage.getItem(key)|| "";
+        input.addEventListener("input",()=>{
+            localStorage.setItem(key,input.value);
+        });
+      });
+     function jour(a,b,c,x) {
+       let z=+date1.value;
+       let y=+date2.value;
+       let v=+date3.value;
+       let co=0;
+       while(+a!= +z || +b!= +y || +c!= +v){
+        if(z<30){
+          z++;
+          co++;
+
+        }else{
+            if(y<12){
+                y++;
+                z=0;
+                co++;
+            }else{
+                v++;
+                z=0;
+                y=0;
+                co++;
+            }
+        }
+       }
+        x.innerHTML=co;
+    }
+    
+    </script>
+</body>
+</html>
